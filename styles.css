@@ -1,0 +1,55 @@
+
+.reserved_key1
+{
+    color: green;
+}
+
+.reserved_key2
+{
+    color: goldenrod;
+}
+
+.comment
+{
+    color: blue;
+}
+
+.preprocess_dir
+{
+    color: purple;
+}
+
+.header_file
+{
+    color: red;
+}
+
+.string
+{
+    color: magenta;
+}
+
+.numeric_constant
+{
+    color: brown;
+}
+
+.ascii_char
+{
+    color: firebrick;
+}
+
+.line_number
+{
+    color: grey;
+    user-select: none;
+}
+
+.line-number {
+    display: inline-block;
+    width: 35px;
+    color: gray;
+    text-align: right;
+    margin-right: 10px;
+    user-select: none;
+}
